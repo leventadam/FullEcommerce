@@ -1,18 +1,12 @@
 import {Router} from 'express';
-
+import { listProducts, getProductsById, createProducts, updateProducts, deleteProducts } from './productsController';
 //product endpoints
 const router =Router();
-router.get("",(req,res) =>{
-  res.send("ürün listesi");
-});
+router.get("/",listProducts);
 
-router.get("/:id",(req,res) =>{
-  console.log(req.params);
-  res.send("tek ürün ");
-});
+router.get("/:id",getProductsById);
 
-router.post("",(req,res)=>{
-  res.send("ürün oluşturuldu");
-});
-
+router.post("/",createProducts);
+router.delete('/:id', deleteProducts);
+router.put('/:id', updateProducts);
 export default router;
