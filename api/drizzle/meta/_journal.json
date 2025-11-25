@@ -2,11 +2,12 @@
   "version": "7",
   "dialect": "postgresql",
   "entries": [
+
     {
-      "idx": 0,
+      "idx": 1,
       "version": "7",
-      "when": 1764077640480,
-      "tag": "0000_goofy_killraven",
+      "when": 1764077926755,
+      "tag": "0001_romantic_shiver_man",
       "breakpoints": true
     }
   ]
